@@ -13,4 +13,13 @@ vim.keymap.set('n', '<C-l>', '<C-w>l', { silent = true })
 -- keymap for cmd --
 vim.keymap.set('n', '<leader>w', '<cmd>w<CR>')
 
+-- LSP recovery --
+vim.keymap.set("n", "<leader>lr", "<cmd>LspRestart<CR>", {
+    desc = "Restart language servers",
+})
+
+vim.keymap.set("n", "<leader>ls", "<cmd>LspStart<CR>", {
+    desc = "Start language servers",
+})
+
 
